@@ -25,7 +25,7 @@ pip install -e ./open_macromolecule-polyagent
 
 ### 2. Clone PolyAgent
 ```bash
-[git clone https://github.com/BARATI-LAB/polyagent.git](https://github.com/BaratiLab/Polymer-Agent.git)
+git clone https://github.com/BaratiLab/Polymer-Agent.git
 ```
 
 ### 3. Create uv environment: https://docs.astral.sh/uv/getting-started/installation/ 
